@@ -19,7 +19,7 @@
 ## Pipeline
 
 ```mermaid
-flowchart LR
+flowchart TB
     A[Raw posts] --> B[Lowercase, strip noise]
     B --> C[Tokenise]
     C --> D[Remove stop words]
